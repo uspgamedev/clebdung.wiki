@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/84293995/160221387-994f45be-c207-4225-bfaf-189f527719bf.png" width="300" height="300" />
+
 ## DESCRIÇÃO
 Inimigo padrão. Vaga pelo mapa em busca do jogador, seguindo-o ao encontrá-lo para matá-lo.
 <br/><br/>
